@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtualenv or venv
+.venv/
+env/
+venv/
+
+# Git & IDE
+.git/
+.gitignore
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+# Logs & temp files
+*.log
+logs/
+*.tmp
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Docker build cache
+*.tar
+*.egg-info/
+dist/
+build/
+
+# Config overrides (optional)
+config.yaml.local
+.env

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 日志（含真实告警数据和内网 IP，禁止提交）
+logs/
+*.log
+
+# 本地配置（含真实密钥，禁止提交）
+config.yaml.local
+.env
+
+# IDE / 系统文件
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

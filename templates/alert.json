@@ -1,0 +1,342 @@
+{
+    "schema": "2.0",
+    "config": {
+        "update_multi": true,
+        "style": {
+            "text_size": {
+                "normal_v2": {
+                    "default": "normal",
+                    "pc": "normal",
+                    "mobile": "heading"
+                }
+            }
+        }
+    },
+    "body": {
+        "direction": "vertical",
+        "padding": "12px 12px 12px 12px",
+        "elements": [
+            {
+                "tag": "column_set",
+                "horizontal_spacing": "8px",
+                "horizontal_align": "left",
+                "columns": [
+                    {
+                        "tag": "column",
+                        "width": "auto",
+                        "elements": [
+                            {
+                                "tag": "markdown",
+                                "content": "**告警名称：**",
+                                "text_align": "left",
+                                "text_size": "normal_v2"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "**发生时间：**",
+                                "text_align": "left",
+                                "text_size": "normal_v2"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "**实例地址：**",
+                                "text_align": "left",
+                                "text_size": "normal_v2"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "**主机标识：**",
+                                "text_align": "left",
+                                "text_size": "normal_v2"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "**资产分组：**",
+                                "text_align": "left",
+                                "text_size": "normal_v2"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "**指标状态：**",
+                                "text_align": "left",
+                                "text_size": "normal_v2"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top"
+                    },
+                    {
+                        "tag": "column",
+                        "width": "auto",
+                        "elements": [
+                            {
+                                "tag": "markdown",
+                                "content": "${name}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "name"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "${time}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "time"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "${addr}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "addr"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "${indent}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "indent"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "${group}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "group"
+                            },
+                            {
+                                "tag": "markdown",
+                                "content": "${status}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "status"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top"
+                    }
+                ],
+                "margin": "0px 0px 0px 0px"
+            },
+            {
+                "tag": "markdown",
+                "content": "##### **可能原因：**",
+                "text_align": "left",
+                "text_size": "normal_v2",
+                "margin": "0px 0px 0px 0px"
+            },
+            {
+                "tag": "markdown",
+                "content": "${reason1}",
+                "text_align": "left",
+                "text_size": "normal_v2",
+                "margin": "0px 0px 0px 0px",
+                "element_id": "reason1"
+            },
+            {
+                "tag": "markdown",
+                "content": "${reason2}",
+                "text_align": "left",
+                "text_size": "normal_v2",
+                "margin": "0px 0px 0px 0px",
+                "element_id": "reason2"
+            },
+            {
+                "tag": "markdown",
+                "content": "${reason3}",
+                "text_align": "left",
+                "text_size": "normal_v2",
+                "margin": "0px 0px 0px 0px",
+                "element_id": "reason3"
+            },
+            {
+                "tag": "markdown",
+                "content": "##### **修复建议：**",
+                "text_align": "left",
+                "text_size": "normal_v2",
+                "margin": "0px 0px 0px 0px"
+            },
+            {
+                "tag": "column_set",
+                "horizontal_align": "left",
+                "columns": [
+                    {
+                        "tag": "column",
+                        "width": "weighted",
+                        "elements": [
+                            {
+                                "tag": "markdown",
+                                "content": "- ${advice1}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "adv1"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top",
+                        "weight": 1
+                    },
+                    {
+                        "tag": "column",
+                        "width": "auto",
+                        "elements": [
+                            {
+                                "tag": "button",
+                                "text": {
+                                    "tag": "plain_text",
+                                    "content": "执行"
+                                },
+                                "type": "primary",
+                                "width": "default",
+                                "size": "medium",
+                                "confirm": {
+                                    "title": {
+                                        "tag": "plain_text",
+                                        "content": ""
+                                    },
+                                    "text": {
+                                        "tag": "plain_text",
+                                        "content": ""
+                                    }
+                                },
+                                "behaviors": [
+                                    {
+                                        "type": "callback",
+                                        "value": {
+                                            "action": "${action1}"
+                                        }
+                                    }
+                                ],
+                                "element_id": "act1"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top"
+                    }
+                ]
+            },
+            {
+                "tag": "column_set",
+                "horizontal_align": "left",
+                "columns": [
+                    {
+                        "tag": "column",
+                        "width": "weighted",
+                        "elements": [
+                            {
+                                "tag": "markdown",
+                                "content": "- ${advice2}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "adv2"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top",
+                        "weight": 1
+                    },
+                    {
+                        "tag": "column",
+                        "width": "auto",
+                        "elements": [
+                            {
+                                "tag": "button",
+                                "text": {
+                                    "tag": "plain_text",
+                                    "content": "执行"
+                                },
+                                "type": "primary",
+                                "width": "default",
+                                "size": "medium",
+                                "behaviors": [
+                                    {
+                                        "type": "callback",
+                                        "value": {
+                                            "action": "${action2}"
+                                        }
+                                    }
+                                ],
+                                "element_id": "act2"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top"
+                    }
+                ]
+            },
+            {
+                "tag": "column_set",
+                "horizontal_align": "left",
+                "columns": [
+                    {
+                        "tag": "column",
+                        "width": "weighted",
+                        "elements": [
+                            {
+                                "tag": "markdown",
+                                "content": "- ${advice3}",
+                                "text_align": "left",
+                                "text_size": "normal_v2",
+                                "element_id": "adv3"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top",
+                        "weight": 1
+                    },
+                    {
+                        "tag": "column",
+                        "width": "auto",
+                        "elements": [
+                            {
+                                "tag": "button",
+                                "text": {
+                                    "tag": "plain_text",
+                                    "content": "执行"
+                                },
+                                "type": "primary",
+                                "width": "default",
+                                "size": "medium",
+                                "behaviors": [
+                                    {
+                                        "type": "callback",
+                                        "value": {
+                                            "action": "${action3}"
+                                        }
+                                    }
+                                ],
+                                "element_id": "act3"
+                            }
+                        ],
+                        "vertical_spacing": "8px",
+                        "horizontal_align": "left",
+                        "vertical_align": "top"
+                    }
+                ]
+            }
+        ]
+    },
+    "header": {
+        "title": {
+            "tag": "plain_text",
+            "content": "服务器故障"
+        },
+        "subtitle": {
+            "tag": "plain_text",
+            "content": ""
+        },
+        "template": "red",
+        "icon": {
+            "tag": "standard_icon",
+            "token": "warn-report_outlined"
+        },
+        "padding": "12px 12px 12px 12px"
+    }
+}

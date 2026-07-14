@@ -1,0 +1,56 @@
+# config.yaml
+llm:
+  api_key: "your_api_key"
+  base_url: "your_api_base_url"
+  model: "your_model_name"
+
+notify:
+  method: "lark"
+
+  bark:
+    token: ""
+    server: ""
+
+  webhook:
+    url: ""
+
+  lark:
+    webhook_url: ""
+    app_id: "your_app_id"
+    app_secret: "your_app_secret"
+    encrypt_key: "your_encrypt_key"
+    receive_id: "your_chat_id"
+    alert_tempid: "your_alert_template_id"
+    alert_tempversion: "1.0.0"
+    exec_tempid: "your_exec_template_id"
+    exec_tempversion: "1.0.0"
+    recover_tempid: "your_recover_template_id"
+    recover_tempversion: "1.0.0"
+
+  # 移动办公（融云 IM）通知，不使用可留空
+  rc:
+    url: ""
+    app_key: ""
+    nonce: ""
+    timestamp: ""
+    signature: ""
+    from_user_id: ""
+    to_group_id: ""
+
+server:
+  host: "0.0.0.0"
+  port: 5000
+  token: "your_webhook_token"
+
+log:
+  to_file: true
+  file_path: "logs/alertbot.log"
+  access_log_path: "logs/access.log"
+  debug: true
+  keep_days: 7
+
+redis:
+  host: "localhost"
+  port: 6379
+  password: "your_redis_password"
+  db: 0
